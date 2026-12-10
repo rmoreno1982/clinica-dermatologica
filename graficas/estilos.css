@@ -177,7 +177,7 @@ body {
 
 .cd-hero {
   padding-top: 100px;
-  min-height: 100vh;
+  min-height: 70vh;
   display: grid;
   grid-template-columns: 1fr;
   background-color: var(--bg-hero);
@@ -310,7 +310,7 @@ body {
 
 .service-card {
   position: relative;
-  height: 390px;
+  height: 350px;
   border-radius: 25px;
   overflow: hidden;
   transition: transform .35s, box-shadow .35s;
