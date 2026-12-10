@@ -177,7 +177,7 @@ body {
 
 .cd-hero {
   padding-top: 100px;
-  min-height: 70vh;
+  min-height: 85vh;
   display: grid;
   grid-template-columns: 1fr;
   background-color: var(--bg-hero);
