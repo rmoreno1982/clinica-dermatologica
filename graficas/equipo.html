@@ -86,7 +86,7 @@
 <!-- ============ EQUIPO MÉDICO ============ -->
 <section class="pb-5" style="background-color: var(--cream);">
   <div class="mx-auto cd-container">
-    <div class="row g-4">
+    <div class="row g-4 align-items-start">
       <div class="col-12 col-lg-6">
         <div class="cd-doctor-card">
           <div class="cd-doctor-image">
@@ -99,6 +99,14 @@
             </div>
             <h3 class="font-display cd-doctor-name">Dra. Carolyn Rodríguez</h3>
             <p class="cd-doctor-specialty">Médico Dermatólogo</p>
+
+            <button type="button" class="d-inline-flex align-items-center text-uppercase cd-doctor-toggle" aria-expanded="false">
+              <span class="cd-doctor-toggle-label">Ver información</span>
+              <span class="cd-doctor-toggle-icon" aria-hidden="true">+</span>
+            </button>
+
+            <div class="cd-doctor-details">
+            <div class="cd-doctor-details-inner">
             <div class="cd-doctor-divider"></div>
 
             <div class="cd-doctor-block">
@@ -145,6 +153,8 @@
               <p class="cd-doctor-text">Sociedad Chilena de Dermatología</p>
               <p class="cd-doctor-text">Colegio Ibero-Latinoamericano de Dermatología (CILAD).</p>
             </div>
+            </div>
+            </div>
           </div>
         </div>
       </div>
@@ -161,6 +171,14 @@
             </div>
             <h3 class="font-display cd-doctor-name">Dr. Claudio Sotomayor Soto</h3>
             <p class="cd-doctor-specialty">Médico Dermatólogo</p>
+
+            <button type="button" class="d-inline-flex align-items-center text-uppercase cd-doctor-toggle" aria-expanded="false">
+              <span class="cd-doctor-toggle-label">Ver información</span>
+              <span class="cd-doctor-toggle-icon" aria-hidden="true">+</span>
+            </button>
+
+            <div class="cd-doctor-details">
+            <div class="cd-doctor-details-inner">
             <div class="cd-doctor-divider"></div>
 
             <div class="cd-doctor-block">
@@ -198,6 +216,8 @@
             <div class="cd-doctor-block">
               <div class="cd-doctor-section-title">Membresías</div>
               <p class="cd-doctor-text">Sociedad Chilena de Dermatología</p>
+            </div>
+            </div>
             </div>
           </div>
         </div>
@@ -302,6 +322,25 @@
   const mobileMenu = document.getElementById('mobileMenu');
   menuBtn.addEventListener('click', () => {
     mobileMenu.classList.toggle('is-open');
+  });
+
+  // Desplegable de doctores: al abrir uno se cierra el otro
+  const doctorCards = document.querySelectorAll('.cd-doctor-card');
+  doctorCards.forEach((card) => {
+    const toggle = card.querySelector('.cd-doctor-toggle');
+    toggle.addEventListener('click', () => {
+      const willOpen = !card.classList.contains('is-open');
+      doctorCards.forEach((other) => {
+        other.classList.remove('is-open');
+        other.querySelector('.cd-doctor-toggle').setAttribute('aria-expanded', 'false');
+        other.querySelector('.cd-doctor-toggle-label').textContent = 'Ver información';
+      });
+      if (willOpen) {
+        card.classList.add('is-open');
+        toggle.setAttribute('aria-expanded', 'true');
+        toggle.querySelector('.cd-doctor-toggle-label').textContent = 'Ocultar información';
+      }
+    });
   });
 </script>
 
