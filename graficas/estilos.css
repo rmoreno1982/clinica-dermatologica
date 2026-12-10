@@ -987,42 +987,6 @@ body {
 /* ---- Tarjetas de equipo médico ---- */
 .cd-doctor-card { border: 1px solid #E8E2D8; overflow: hidden; background: #fff; }
 
-/* Desplegable de información del doctor (equipo.html) */
-.cd-doctor-toggle {
-  gap: 10px;
-  padding: 0;
-  border: 0;
-  background: none;
-  font-size: 11px;
-  font-weight: 600;
-  letter-spacing: 0.2em;
-  color: var(--gold);
-  cursor: pointer;
-}
-.cd-doctor-toggle:hover { color: var(--gold-dark); }
-.cd-doctor-toggle-icon {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: 22px;
-  height: 22px;
-  border: 1px solid currentColor;
-  border-radius: 50%;
-  font-size: 14px;
-  line-height: 1;
-  transition: transform 0.3s;
-}
-.cd-doctor-card.is-open .cd-doctor-toggle-icon { transform: rotate(45deg); }
-
-.cd-doctor-details {
-  display: grid;
-  grid-template-rows: 0fr;
-  transition: grid-template-rows 0.4s ease;
-}
-.cd-doctor-card.is-open .cd-doctor-details { grid-template-rows: 1fr; }
-.cd-doctor-details-inner { overflow: hidden; min-height: 0; }
-.cd-doctor-card.is-open .cd-doctor-details-inner { padding-top: 24px; }
-
 /* Preview del equipo en el inicio */
 .cd-team-preview { max-width: 960px; }
 .cd-team-preview .cd-doctor-info { background-color: #fff; }
