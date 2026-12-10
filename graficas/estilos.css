@@ -201,7 +201,7 @@ body {
 @media (min-width: 480px) { .cd-hero-title { font-size: 40px; }  }
 @media (min-width: 768px) { .cd-hero-title { font-size: 46px; } }
 @media (min-width: 1024px) { .cd-hero-title { font-size: 52px; line-height: 1.08; } }
-@media (min-width: 1280px) { .cd-hero-title { font-size: 58px; } }
+@media (min-width: 1280px) { .cd-hero-title { font-size: 48px; } }
 
 .cd-hero-divider { height: 1px; width: 60px; background-color: var(--gold); margin-bottom: 28px; }
 
