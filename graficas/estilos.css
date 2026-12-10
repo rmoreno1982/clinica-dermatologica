@@ -680,7 +680,7 @@ body {
 
 .cd-footer-heading { font-size: 11px; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; color: rgba(196, 162, 82, 0.8); margin-bottom: 20px; }
 
-.cd-footer-list { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 12px; }
+.cd-footer-list { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; }
 .cd-footer-link { font-size: 13px; font-weight: 400; color: rgba(255, 255, 255, 0.4); text-decoration: none; transition: color 0.2s; }
 .cd-footer p{ font-size: 13px;margin-bottom: 0px; font-weight: 400; color: rgba(255, 255, 255, 0.4); transition: color 0.2s; }
 
@@ -690,10 +690,9 @@ body {
 
 .footer-social {
       display: flex;
-      align-items: center;
-      justify-content: center;
+      
       gap: 20px;
-      margin-bottom: 32px;
+      
     }
 
     .social-icon {
