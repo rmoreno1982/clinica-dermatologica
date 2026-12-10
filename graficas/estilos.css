@@ -987,6 +987,10 @@ body {
 /* ---- Tarjetas de equipo médico ---- */
 .cd-doctor-card { border: 1px solid #E8E2D8; overflow: hidden; background: #fff; }
 
+/* Preview del equipo en el inicio */
+.cd-team-preview { max-width: 960px; }
+.cd-team-preview .cd-doctor-info { background-color: #fff; }
+
 .cd-doctor-image { height: 300px; overflow: hidden;}
 @media (min-width: 640px) { .cd-doctor-image { height: 480px; } }
 .cd-doctor-image img { width: 100%; height: 100%; object-fit: cover; object-position: top;}
