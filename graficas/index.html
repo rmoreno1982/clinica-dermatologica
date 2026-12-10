@@ -161,17 +161,8 @@
     <div class="position-relative overflow-hidden cd-about-image-wrap">
       <div class="cd-gallery">
         <img src="https://images.unsplash.com/photo-1759262151080-e05ba1c6294f?w=800&h=700&fit=crop&auto=format" alt="Interior de la Clínica Consistorial" class="cd-gallery-img is-active" />
-        <img src="assets/foto-clinica.jpg" alt="Recepción de la Clínica Consistorial" class="cd-gallery-img" />
-        <img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?w=800&h=700&fit=crop&auto=format" alt="Sala de atención de la Clínica Consistorial" class="cd-gallery-img" />
       </div>
       <div class="position-absolute top-0 start-0 end-0 bottom-0 cd-about-overlay"></div>
-
-      <button type="button" id="galleryPrev" class="cd-gallery-btn cd-gallery-prev" aria-label="Imagen anterior">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>
-      </button>
-      <button type="button" id="galleryNext" class="cd-gallery-btn cd-gallery-next" aria-label="Siguiente imagen">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg>
-      </button>
     </div>
 
     <div class="d-flex flex-column justify-content-center cd-about-content">
@@ -194,7 +185,10 @@
         Nuestro compromiso es que cada paciente reciba una atención de excelencia en un ambiente cálido y de confianza.
       </p>
 
-      
+      <a href="clinica.html" class="d-inline-flex align-items-center align-self-start text-uppercase text-decoration-none cd-btn-gold">
+        Ver más
+        <span class="cd-arrow">→</span>
+      </a>
     </div>
   </div>
 </section>
@@ -498,20 +492,6 @@
   const mobileMenu = document.getElementById('mobileMenu');
   menuBtn.addEventListener('click', () => {
     mobileMenu.classList.toggle('is-open');
-  });
-
-  const galleryImgs = document.querySelectorAll('.cd-gallery-img');
-  let gallerySlide = 0;
-  function showGallerySlide(index) {
-    galleryImgs.forEach((img, i) => img.classList.toggle('is-active', i === index));
-  }
-  document.getElementById('galleryNext').addEventListener('click', () => {
-    gallerySlide = (gallerySlide + 1) % galleryImgs.length;
-    showGallerySlide(gallerySlide);
-  });
-  document.getElementById('galleryPrev').addEventListener('click', () => {
-    gallerySlide = (gallerySlide - 1 + galleryImgs.length) % galleryImgs.length;
-    showGallerySlide(gallerySlide);
   });
 </script>
 
