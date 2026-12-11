@@ -108,6 +108,8 @@ body {
 
 
 .cd-nav { display: none; gap: 28px; align-items: center; }
+.cd-nav { margin-left: auto; }            /* menú alineado a la derecha */
+.cd-nav .cd-nav-cta { margin-left: 8px; } /* botón como último ítem del menú */
 @media (min-width: 1024px) { .cd-nav { display: flex; } }
 
 .cd-nav-link {
